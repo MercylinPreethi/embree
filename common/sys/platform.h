@@ -140,7 +140,7 @@
 #endif
 //#define __forceinline        __forceinline
 //#define __restrict           __restrict
-#if defined(__INTEL_COMPILER)
+#if defined(__INTEL_COMPILER) || defined(__clang__)
 #define __restrict__           __restrict
 #else
 #define __restrict__           //__restrict // causes issues with MSVC
